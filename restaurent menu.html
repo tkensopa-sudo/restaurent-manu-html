@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"> 
+    <title>Sirorab Matcha</title>
+    <style>
+      #header-img {
+        text-align: center;
+        color: #83b028;
+      }
+
+      nav ul {
+        list-style-type: none;
+        padding: 0;
+      }
+     
+      nav ul li {
+        display: inline;
+        margin-right: 10px;
+      }
+
+      #order-form {
+        color: #93c039;
+      }
+
+      #submit{
+        background-color: aquamarine;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header id="header-img">
+      <h1>Sirorab Matcha</h1>
+      <nav>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#order-form">Order</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="menu">
+        <h2>Menu</h2>
+        <article>
+          <figure>
+            <img 
+            width="300"
+            src="https://i.pinimg.com/736x/45/9a/fb/459afbc3f9000c8001ab06e67549b924.jpg"
+            alt="Matcha Latte"
+            >
+            <h3>Matcha Latte</h3>
+            <figcaption>Matcha latte (抹茶ラテ)</figcaption>
+            <p>Matcha latte (抹茶ラテ) is a beverage made by combining matcha, a powdered green tea originating from Japan, with milk or a milk substitute.</p>
+          </figure>
+        </article>
+
+        <article>
+          <figure>
+            <img
+            width="350"
+            src="https://i.pinimg.com/1200x/6d/13/0c/6d130c933c77fea3a90673dd5a925eba.jpg"
+            alt="Matcha Coconut Water"
+            >
+            <h3>Matcha Coconut Water</h3>
+            <figcaption>Matcha coconut water (抹茶ココナッツ水)</figcaption>
+            <p>Matcha coconut water is a refreshing drink made by combining matcha powder with coconut water, offering a unique blend of earthy and tropical flavors.</p>
+          </figure>
+        </article>
+
+        <article>
+          <figure>
+            <img
+            width="350"
+            src="https://i.pinimg.com/736x/f8/06/b4/f806b4e781a4dd12eafe34896889404c.jpg"
+            alt="Pure Matcha Icecream"
+            >
+            <h3>Pure Matcha Icecream</h3>
+            <figcaption>Pure matcha ice cream (抹茶アイスクリーム)</figcaption>
+            <p>Pure matcha ice cream is a delightful dessert made with high-quality matcha powder, creating a rich and creamy texture with a distinct, earthy flavor.</p>
+          </figure>
+        </article>
+      </section>
+
+      <br><br>
+
+      <section id="order-form">
+        <h2>Place Your Order</h2>
+        <form>
+          <label>Matcha Latte: 
+          <input 
+          type="number" 
+          min="0" 
+          max="10"
+          >
+        </label>
+          <br>
+
+          <label>
+            <input type="radio"
+            name="option">
+            Icecream
+          </label>
+
+          <br>
+
+          <label>
+            <input type="radio"
+            name="option">
+            Wipped Cream
+          </label>
+
+          <br>
+
+          <label>
+            <textarea 
+            id="matcha-latte" 
+            rows="5" 
+            cols="40"
+            placeholder="Special requests">
+          </textarea>
+          </label>
+              
+
+          
+          <br><br>
+
+          <label>
+            Matcha Coconut Water:
+            <input type="number" min="0" max="10">
+          </label>
+
+          <br>
+
+          <label>
+            <input type="checkbox">
+            Add lemon
+          </label>
+
+          <br>
+
+          <label>
+            <input type="checkbox">
+            Add mint
+          </label>
+
+          <br>
+
+          <label>
+            <textarea
+            id="matcha-coconut-water"
+            rows="5"
+            cols="40"
+            placeholder="Special Requests">
+            </textarea>
+          </label>
+
+          <br><br>
+
+          <label>
+          Pure Matcha Icecream: 
+          <input 
+          type="number" 
+          min="0" 
+          max="10"
+          >
+        </label>
+          <br>
+
+          <label>
+            <input type="radio"
+            name="option">
+            Icecream
+          </label>
+
+          <br>
+
+          <label>
+            <input type="radio"
+            name="option">
+            Wipped Cream
+          </label>
+
+          <br>
+
+          <label>
+            <textarea 
+            id="pure matcha-icecream"
+            rows="5" 
+            cols="40"
+            placeholder="Special requests">
+          </textarea>
+          </label>
+
+          <br><br>
+
+          <label>
+            <input id="submit" type="submit" value="Go To Checkout">
+          </label>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Made with love by Sirorab matcha
+      </p>
+    </footer>
+  </body>
+</html>
